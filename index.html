@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Vigilantes | Hell's Kitchen Edit</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@600;700&family=Montserrat:wght@400;600&display=swap">
+</head>
+<body>
+
+<!-- نقاط التنقل  -->
+<nav class="section-nav" id="section-nav">
+    <button class="dot" data-target="hero" data-theme="dd" aria-label="Hero"></button>
+    <button class="dot" data-target="dd-info" data-theme="dd" aria-label="Daredevil profile"></button>
+    <button class="dot" data-target="dd-weapon" data-theme="dd" aria-label="Daredevil weapon"></button>
+    <button class="dot" data-target="pun-info" data-theme="pun" aria-label="Punisher profile"></button>
+    <button class="dot" data-target="pun-weapon" data-theme="pun" aria-label="Punisher weapon"></button>
+    <button class="dot" data-target="bull-info" data-theme="bull" aria-label="Bullseye profile"></button>
+    <button class="dot" data-target="bull-weapon" data-theme="bull" aria-label="Bullseye weapon"></button>
+</nav>
+
+<!-- شكل الماوس  -->
+<div id="cursor" class="show">
+  <div class="c-dd"><div class="ring"></div><div class="ring ring2"></div><div class="dot"></div></div>
+  <div class="c-pun"><div class="scope"></div><div class="h"></div><div class="h h2"></div><div class="v"></div><div class="v v2"></div><div class="dot"></div></div>
+  <div class="c-bull"><div class="ring"></div><div class="h"></div><div class="v"></div><div class="dot"></div></div>
+</div>
+
+    <!-- 1. الصفحة الرئيسية -->
+    <section class="hero-section" id="hero" data-cursor="dd">
+        <div class="hero-content">
+            <p class="hero-intro-text">THE KITCHEN'S VIGILANTES</p>
+            <h1 class="glitch-text">DAREDEVIL</h1>
+            <p class="hero-sub">Three men, three codes, one brutal city at war.</p>
+            <img src="daredevil-logo.png" alt="Daredevil Logo" class="dd-logo-img">
+        </div>
+    </section>
+
+    <!-- 2. قسم معلومات ديرديفل -->
+    <section class="section-block daredevil-info-section" id="dd-info" data-cursor="dd">
+        <div class="bg-layer radar-bg" id="radar-bg-1"></div>
+        <div class="info-container content">
+            <div class="info-image-container">
+                <img src="daredevil.jpg" alt="Daredevil Portrait" class="char-portrait">
+            </div>
+            <div class="info-text">
+                <h2>THE MAN WITHOUT FEAR</h2>
+                
+                <div class="fields-grid">
+                    <div class="field">
+                        <label>Real Identity</label>
+                        <div class="val">Matthew Michael Murdock</div>
+                    </div>
+                    <div class="field">
+                        <label>Occupation</label>
+                        <div class="val">Defense Attorney</div>
+                    </div>
+                    <div class="field">
+                        <label>Base</label>
+                        <div class="val">Hell's Kitchen, New York</div>
+                    </div>
+                    <div class="field">
+                        <label>Condition</label>
+                        <div class="val">Blind since childhood</div>
+                    </div>
+                </div>
+
+                <p class="story-text">Blinded as a boy by a chemical spill, Matt Murdock lost his sight but gained senses sharpened far beyond human limits — hearing, touch, smell, and taste so refined they let him "see" the world in a kind of living radar sense. By day he practices law; by night he polices the same streets from the rooftops.</p>
+                <p class="story-text" style="margin-top: 15px;">He fights not for vengeance but for a code: due process even when the system fails, mercy even for men who don't deserve it.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. قسم سلاح ديرديفل -->
+    <section class="section-block weapon-block" id="dd-weapon" data-cursor="dd">
+        <div class="bg-layer radar-bg" id="radar-bg-2"></div>
+        <div class="content weapon-grid-layout">
+            <div>
+                <h2 class="name" style="font-size:clamp(30px,4.5vw,58px); color: #ff1e1e; font-family: 'Anton', sans-serif; margin-bottom: 20px;">THE BILLY CLUB</h2>
+                
+                <p class="bio-text">A collapsible baton disguised as a blind man's cane — the perfect object for a man who needs a reason to be seen carrying it. Two sections joined by a hidden grapple line, it snaps together into a full staff for close combat or springs apart to fire a length of cable across rooftops.</p>
+                <p class="bio-text" style="margin-top: 15px;">Murdock never uses a gun. The club is blunt by design — built to break bones, not end lives.</p>
+                
+                <div style="margin-top:26px">
+                    <div class="stat"><div class="stat-top"><span>Lethality</span><span>Low — non-lethal by design</span></div><div class="track"><div class="fill" data-w="25"></div></div></div>
+                    <div class="stat"><div class="stat-top"><span>Versatility</span><span>Grapple / baton / cane</span></div><div class="track"><div class="fill" data-w="90"></div></div></div>
+                    <div class="stat"><div class="stat-top"><span>Concealment</span><span>Hidden in plain sight</span></div><div class="track"><div class="fill" data-w="95"></div></div></div>
+                </div>
+            </div>
+
+            <div>
+                <label class="photo-slot" for="photo-dd-weapon">
+                    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                    <img id="img-dd-weapon" src="daredevil-billy-clup.jpeg" alt="Billy Club photo" style="display: block;">
+                    <span class="prompt" id="prompt-dd-weapon" style="display: none;">Click to add weapon photo</span>
+                    <input type="file" id="photo-dd-weapon" accept="image/*" onchange="loadPhoto(this,'img-dd-weapon','prompt-dd-weapon')">
+                </label>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. قسم معلومات ذا بانشر -->
+    <section class="section-block punisher-section" id="pun-info" data-cursor="pun">
+        <div class="punisher-glitch-bg">
+            <div class="skull-layer" style="background-image: url('the punisher skull.jpeg');"></div>
+            <div class="skull-layer glitch-layer-1" style="background-image: url('the punisher skull.jpeg');"></div>
+            <div class="scanlines"></div>
+        </div>
+
+        <div class="content punisher-content">
+            <h2 class="name pun-title">THE PUNISHER</h2>
+            <div class="alias pun-alias">"Judge, Jury, and Executioner"</div>
+
+            <div class="dossier-grid">
+                <label class="photo-slot pun-slot" for="photo-pun">
+                    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                    <img id="img-pun" src="punisher.jpeg" alt="Punisher photo" style="display: block;">
+                    <span class="prompt" id="prompt-pun" style="display: none;">Click to add photo</span>
+                    <input type="file" id="photo-pun" accept="image/*" onchange="loadPhoto(this,'img-pun','prompt-pun')">
+                </label>
+
+                <div>
+                    <div class="fields-grid">
+                        <div class="field"><label class="pun-label">Real Identity</label><div class="val pun-val">Francis "Frank" Castle</div></div>
+                        <div class="field"><label class="pun-label">Occupation</label><div class="val pun-val">Former Marine, USMC</div></div>
+                        <div class="field"><label class="pun-label">Base</label><div class="val pun-val">New York City — mobile</div></div>
+                        <div class="field"><label class="pun-label">Turning Point</label><div class="val pun-val">Family killed in crossfire</div></div>
+                    </div>
+                    <p class="story-text pun-story">A decorated combat veteran, Frank Castle came home from war to lose everything in a single afternoon. What was left of him became a one-man war on organized crime — methodical, unrelenting, and willing to do what no one else in this city will.</p>
+                    <p class="story-text pun-story" style="margin-top: 15px;">Where Murdock keeps a code, Castle burned his. He doesn't arrest — he ends things permanently.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. قسم سلاح ذا بانشر -->
+    <section class="section-block weapon-block punisher-section" id="pun-weapon" data-cursor="pun">
+        <div class="punisher-glitch-bg">
+            <div class="skull-layer" style="background-image: url('the punisher skull.jpeg');"></div>
+            <div class="skull-layer glitch-layer-1" style="background-image: url('the punisher skull.jpeg');"></div>
+            <div class="scanlines"></div>
+        </div>
+
+        <div class="content weapon-grid-layout punisher-content">
+            <div>
+                <h2 class="name" style="font-size:clamp(30px,4.5vw,58px); color: var(--pun-bone); font-family: 'Anton', sans-serif; margin-bottom: 20px;">SNIPER OVERWATCH</h2>
+                <p class="bio-text" style="color:var(--pun-bone)">Equipped with a long-range military sniper rifle for silent, distant elimination. Frank utilizes high-precision optics and absolute patience to neutralize targets across city blocks before they ever know he is tracking them.</p>
+                <p class="bio-text" style="color:var(--pun-bone); margin-top: 15px;">Every shot is calculated with tactical precision, ensuring threats are completely neutralized from the shadows without a trace of warning.</p>
+                
+                <div style="margin-top:26px">
+                    <div class="stat"><div class="stat-top" style="color:var(--pun-bone)"><span>Range</span><span>Maximum Precision</span></div><div class="track"><div class="fill" data-w="98" style="background:var(--pun-bone)"></div></div></div>
+                    <div class="stat"><div class="stat-top" style="color:var(--pun-bone)"><span>Lethality</span><span>Deadly Accuracy</span></div><div class="track"><div class="fill" data-w="95" style="background:var(--pun-bone)"></div></div></div>
+                </div>
+            </div>
+            <div>
+                <label class="photo-slot pun-slot" for="photo-pun-weapon">
+                    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                    <img id="img-pun-weapon" src="punisher-weapon.jpeg" alt="Punisher Weapon" style="display: block;">
+                    <span class="prompt" id="prompt-pun-weapon" style="display: none;">Click to add weapon photo</span>
+                    <input type="file" id="photo-pun-weapon" accept="image/*" onchange="loadPhoto(this,'img-pun-weapon','prompt-pun-weapon')">
+                </label>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. قسم معلومات بولزاي -->
+    <section class="section-block bullseye-section" id="bull-info" data-cursor="bull">
+        <div class="content">
+            <h2 class="name" style="font-family:'Anton', sans-serif; font-size:3.5rem; color:var(--bull-blue);">BULLSEYE</h2>
+            <div class="alias" style="font-family:'Montserrat', sans-serif; font-size:1rem; color:#4ea8de; letter-spacing:3px; margin-bottom:30px;">"The Man Who Never Misses"</div>
+
+            <div class="dossier-grid">
+                <label class="photo-slot bull-slot" for="photo-bull">
+                    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                    <img id="img-bull" src="Bullseye (2).jpeg" alt="Bullseye photo" style="display: block;">
+                    <span class="prompt" id="prompt-bull" style="display: none;">Click to add photo</span>
+                    <input type="file" id="photo-bull" accept="image/*" onchange="loadPhoto(this,'img-bull','prompt-bull')">
+                </label>
+
+                <div>
+                    <div class="fields-grid">
+                        <div class="field"><label class="bull-label">Real Identity</label><div class="val bull-val">Withheld — multiple aliases</div></div>
+                        <div class="field"><label class="bull-label">Occupation</label><div class="val bull-val">Contract Killer</div></div>
+                        <div class="field"><label class="bull-label">Base</label><div class="val bull-val">Wherever the contract pays</div></div>
+                        <div class="field"><label class="bull-label">Signature</label><div class="val bull-val">Never fails a kill</div></div>
+                    </div>
+                    <p class="story-text bull-story">A former athlete whose aim never fails, this assassin can turn almost any object — a paperclip, a pen, a playing card — into a lethal projectile with perfect accuracy. He kills for money, but stays in Hell's Kitchen for the game.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. قسم سلاح بولزاي -->
+    <section class="section-block weapon-block bullseye-section" id="bull-weapon" data-cursor="bull">
+        <div class="content weapon-grid-layout">
+            <div>
+                <h2 class="name" style="font-size:clamp(30px,4.5vw,58px); color: var(--bull-blue); font-family: 'Anton', sans-serif; margin-bottom: 20px;">LETHAL ARSENAL</h2>
+                <p class="bio-text" style="color:var(--bull-text)">His true weapon isn't in his hand — it's his aim. Playing cards are his signature throw, but the file lists paperclips, darts, and shards of glass as confirmed kill methods.</p>
+                <div style="margin-top:26px">
+                    <div class="stat"><div class="stat-top" style="color:var(--bull-blue)"><span>Accuracy</span><span>Never misses</span></div><div class="track"><div class="fill" data-w="99" style="background:var(--bull-blue)"></div></div></div>
+                    <div class="stat"><div class="stat-top" style="color:var(--bull-blue)"><span>Lethality</span><span>Maximum</span></div><div class="track"><div class="fill" data-w="97" style="background:var(--bull-blue)"></div></div></div>
+                </div>
+            </div>
+            <div>
+                <label class="photo-slot bull-slot" for="photo-bull-weapon">
+                    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                    <img id="img-bull-weapon" src="bullseye-weapon.jpeg" alt="Bullseye Weapon" style="display: block;">
+                    <span class="prompt" id="prompt-bull-weapon" style="display: none;">Click to add weapon photo</span>
+                    <input type="file" id="photo-bull-weapon" accept="image/*" onchange="loadPhoto(this,'img-bull-weapon','prompt-bull-weapon')">
+                </label>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
